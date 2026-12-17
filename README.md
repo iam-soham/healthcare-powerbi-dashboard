@@ -73,7 +73,7 @@ DIVIDE(
 1. Install Power BI Desktop.
 2. Open `Healthcare_Analytics.pbix`.
 
-Data source: [Kaggle dataset](https://www.kaggle.com/datasets/digutlaranjithkumar/india-hospitalreadmission-dataset-20152024)
+Data source: [Kaggle dataset](https://www.kaggle.com/datasets/digutlaranjithkumar/india-hospital-readmission-dataset-20152024)
 
 ## Limitations
 
