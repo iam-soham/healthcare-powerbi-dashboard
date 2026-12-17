@@ -4,7 +4,7 @@ An interactive Power BI dashboard on 120,000 hospital admissions (2015–2024) a
 
 **Tools:** Power BI Desktop, Power Query, DAX
 
-![Executive Overview](images/1-executive-overview.png)
+![Executive Overview](1-executive-overview.png)
 
 ## Headline numbers
 
@@ -24,13 +24,13 @@ An interactive Power BI dashboard on 120,000 hospital admissions (2015–2024) a
 | Tooltip | State-level detail on map hover |
 
 ### Clinical Risk & Quality
-![Clinical Risk and Quality](images/2-clinical-risk.png)
+![Clinical Risk and Quality](2-clinical-risk.png)
 
 ### Financial Analysis
-![Financial Analysis](images/3-financial-analysis.png)
+![Financial Analysis](3-financial-analysis.png)
 
 ### Hospital Network
-![Hospital Network](images/4-hospital-network.png)
+![Hospital Network](4-hospital-network.png)
 
 ### Decomposition Tree
 ![Decomposition tree](5-decomposition-tree.png)
